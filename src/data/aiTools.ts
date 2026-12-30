@@ -86,10 +86,10 @@ export const defaultCategories: Category[] = [
         quotaInfo: "ChatGPT - Chrome Web Store",
       },
       {
-        id: "fello-browser",
-        title: "Fello AI",
-        url: "https://fello.ai",
-        quotaInfo: "AI 驅動的智能瀏覽器",
+        id: "ego-browser",
+        title: "ego(lite)",
+        url: "https://lite.ego.app/zh-hant",
+        quotaInfo: "AI agent 瀏覽器",
       },
       {
         id: "anchor-browser",
@@ -349,6 +349,12 @@ export const defaultCategories: Category[] = [
         title: "Orca",
         url: "https://orca.dev/",
         quotaInfo: "Agent IDE，平行執行多個 coding agent，免費開源 (MIT)",
+      },
+      {
+        id: "lm-studio",
+        title: "LM Studio",
+        url: "https://lmstudio.ai/",
+        quotaInfo: "本地端管理LLM的桌面應用程式",
       },
     ],
   },
